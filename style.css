@@ -1,0 +1,155 @@
+/* Custom styles for Streamlit Document Management Application */
+
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Main app header */
+.main-header {
+    background: linear-gradient(135deg, #00796b 0%, #004d40 100%);
+    padding: 2.5rem;
+    border-radius: 16px;
+    color: white;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 20px rgba(0, 77, 64, 0.15);
+    position: relative;
+    overflow: hidden;
+}
+
+.main-header::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255,255,255,0.05) 0%, transparent 80%);
+    pointer-events: none;
+}
+
+.main-header h1 {
+    margin: 0;
+    font-size: 2.2rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.main-header p {
+    margin: 8px 0 0 0;
+    opacity: 0.9;
+    font-size: 1.1rem;
+    font-weight: 300;
+}
+
+/* KPI Cards Layout */
+.metric-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.25rem;
+    margin-bottom: 2rem;
+}
+
+.metric-card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    border-left: 5px solid #00796b;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.04), 0 1px 3px rgba(0, 0, 0, 0.02);
+    transition: all 0.3s cubic-bezier(.25,.8,.25,1);
+}
+
+.metric-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08), 0 6px 6px rgba(0, 0, 0, 0.05);
+}
+
+.metric-card.warning {
+    border-left-color: #f57c00;
+}
+
+.metric-card.info {
+    border-left-color: #0288d1;
+}
+
+.metric-card.danger {
+    border-left-color: #d32f2f;
+}
+
+.metric-title {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #546e7a;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.5rem;
+}
+
+.metric-value {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #263238;
+    line-height: 1.2;
+}
+
+.metric-subtitle {
+    font-size: 0.8rem;
+    color: #90a4ae;
+    margin-top: 0.25rem;
+}
+
+/* Card layout for info blocks */
+.glass-card {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 16px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.05);
+}
+
+.card-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #004d40;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #e0f2f1;
+    padding-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* custom table container */
+.table-container {
+    background-color: white;
+    border-radius: 12px;
+    padding: 1rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+    border: 1px solid #eceff1;
+    margin-bottom: 2rem;
+}
+
+/* SQL query display box */
+.sql-box {
+    background-color: #1e1e1e;
+    color: #9cdcfe;
+    padding: 1rem;
+    border-radius: 8px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.9rem;
+    border-left: 4px solid #4ec9b0;
+    margin-bottom: 1rem;
+    overflow-x: auto;
+}
+
+.sql-title {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #858585;
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+}
